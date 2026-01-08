@@ -1,0 +1,55 @@
+{
+    "products": [
+        {
+        "id": 1,
+        "name": "Wireless Mouse",
+        "price": 25.99,
+        "inStock": true
+        },
+        {
+        "id": 2,
+        "name": "Bluetooth Keyboard",
+        "price": 45.00,
+        "inStock": false
+        },
+        {
+        "id": 3,
+        "name": "HD Monitor",
+        "price": 150.75,
+        "inStock": true
+        }
+    ],
+    "employees": [
+        {
+        "id": 1,
+        "name": "Alice Johnson",
+        "position": "Sales Manager",
+        "salary": 75000
+        },
+        {
+        "id": 2,
+        "name": "Bob Smith",
+        "position": "Software Engineer",
+        "salary": 90000
+        },
+        {
+        "id": 3,
+        "name": "Charlie Brown",
+        "position": "Product Designer",
+        "salary": 68000
+        }
+    ],
+    "customers": [
+        {
+        "id": 1,
+        "name": "David Lee",
+        "email": "david.lee@example.com",
+        "phone": "555-1234"
+        },
+        {
+        "id": 2,
+        "name": "Eva Martinez",
+        "email": "eva.martinez@example.com",
+        "phone": "555-5678"
+        }]
+}

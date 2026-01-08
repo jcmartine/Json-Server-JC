@@ -1,0 +1,39 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Wireless Mouse",
+            "description": "A smooth and responsive wireless mouse with ergonomic design.",
+            "price": 25.99,
+            "stock": 150
+        },
+        {
+            "id": 2,
+            "name": "Mechanical Keyboard",
+            "description": "A durable mechanical keyboard with customizable RGB lighting.",
+            "price": 89.99,
+            "stock": 80
+        },
+        {
+            "id": 3,
+            "name": "HD Monitor",
+            "description": "A 24-inch HD monitor with vibrant colors and sharp resolution.",
+            "price": 149.99,
+            "stock": 60
+        },
+        {
+            "id": 4,
+            "name": "USB-C Hub",
+            "description": "A versatile USB-C hub with multiple ports for connectivity.",
+            "price": 39.99,
+            "stock": 200
+        },
+        {
+            "id": 5,
+            "name": "External Hard Drive",
+            "description": "A portable external hard drive with 1TB storage capacity.",
+            "price": 59.99,
+            "stock": 120
+        }
+    ]
+}
